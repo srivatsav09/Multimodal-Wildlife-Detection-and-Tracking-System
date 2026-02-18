@@ -1,0 +1,13 @@
+train: C:/VIT/Capstone/Code_2/YOLOv8-DeepSORT-Object-Tracking/ultralytics/yolo/v8/detect/Animal-detection-yolov8-4/train/images
+val: C:/VIT/Capstone/Code_2/YOLOv8-DeepSORT-Object-Tracking/ultralytics/yolo/v8/detect/Animal-detection-yolov8-4/valid/images
+test: C:/VIT/Capstone/Code_2/YOLOv8-DeepSORT-Object-Tracking/ultralytics/yolo/v8/detect/Animal-detection-yolov8-4/test/images
+
+nc: 13
+names: ['', 'Cat', 'Dog', 'Elephant', 'Pig', 'Tikus', 'bunny', 'cattle', 'cute', 'leopard', 'lion', 'rat', 'tiger']
+
+roboflow:
+  workspace: class-bmrn6
+  project: animal-detection-yolov8
+  version: 4
+  license: Public Domain
+  url: https://universe.roboflow.com/class-bmrn6/animal-detection-yolov8/dataset/4
